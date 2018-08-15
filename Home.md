@@ -1,1 +1,2 @@
-Welcome to the RentHouse wiki!
+ejemplo component
+ng g c components/unidades
